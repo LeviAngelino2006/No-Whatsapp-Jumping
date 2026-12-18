@@ -1,0 +1,7 @@
+body { width: 290px; padding: 14px; }
+header { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+h1 { font-size: 15px; margin: 0; }
+.fila { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px; border-radius: 10px; background: var(--panel); cursor: pointer; }
+.fila span { display: flex; flex-direction: column; gap: 4px; }
+.fila small { color: var(--suave); font-size: 12px; }
+.nota { margin: 10px 0 0; color: var(--suave); font-size: 12px; }

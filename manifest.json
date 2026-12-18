@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "No WhatsApp Jumping",
+  "version": "1.1.0",
+  "description": "Los links de WhatsApp se abren en tu pestaña de WhatsApp Web, sin saltar a la app ni abrir pestañas nuevas.",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "storage",
+    "declarativeNetRequest",
+    "tabs",
+    "scripting"
+  ],
+  "host_permissions": [
+    "*://wa.me/*",
+    "*://*.whatsapp.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "No WhatsApp Jumping",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "redirigir.html"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}
